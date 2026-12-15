@@ -1,0 +1,10 @@
+# Local backups & generated personal reports (NEVER commit!)
+local_backups/
+backups/
+*.reg
+*.bak
+*.log
+AI-NoPoop-Report.html
+*_backup_*.json
+.DS_Store
+Thumbs.db

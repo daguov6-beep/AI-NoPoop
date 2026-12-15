@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="poopGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#9A5B2F"/>
+      <stop offset="55%" stop-color="#78421B"/>
+      <stop offset="100%" stop-color="#532C10"/>
+    </linearGradient>
+    <linearGradient id="banGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF4D4F"/>
+      <stop offset="100%" stop-color="#D92D20"/>
+    </linearGradient>
+    <filter id="shadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+
+  <!-- Rounded dark tech badge background -->
+  <rect x="12" y="12" width="232" height="232" rx="52" fill="url(#bgGrad)" stroke="#334155" stroke-width="4"/>
+
+  <!-- Subtle AI circuit accents -->
+  <g stroke="#38BDF8" stroke-width="2.5" stroke-opacity="0.28" fill="none" stroke-linecap="round">
+    <path d="M36 72 H56 L66 82"/>
+    <circle cx="36" cy="72" r="3.5" fill="#38BDF8" fill-opacity="0.35"/>
+    <path d="M220 184 H200 L190 174"/>
+    <circle cx="220" cy="184" r="3.5" fill="#38BDF8" fill-opacity="0.35"/>
+    <path d="M196 48 V64 L184 76"/>
+    <circle cx="196" cy="48" r="3.5" fill="#38BDF8" fill-opacity="0.35"/>
+  </g>
+
+  <!-- Cartoon Poop Silhouette -->
+  <g filter="url(#shadow)">
+    <!-- Top swirl -->
+    <path d="M128 60 C138 60, 146 72, 138 82 C152 84, 162 96, 154 108 C172 112, 182 128, 172 142 C188 148, 192 172, 174 182 C160 190, 96 190, 82 182 C64 172, 68 148, 84 142 C74 128, 84 112, 102 108 C94 96, 104 84, 118 82 C118 72, 122 60, 128 60 Z" fill="url(#poopGrad)" stroke="#3E1E08" stroke-width="4" stroke-linejoin="round"/>
+    <!-- Highlight curves -->
+    <path d="M98 156 C108 152, 122 152, 132 156" stroke="#B67241" stroke-width="4" stroke-linecap="round" fill="none" opacity="0.55"/>
+    <path d="M108 124 C118 121, 130 121, 140 124" stroke="#B67241" stroke-width="3.5" stroke-linecap="round" fill="none" opacity="0.55"/>
+    <!-- Cute mischievous eyes -->
+    <circle cx="111" cy="138" r="9" fill="#FFFFFF"/>
+    <circle cx="145" cy="138" r="9" fill="#FFFFFF"/>
+    <circle cx="113" cy="139" r="4.5" fill="#0F172A"/>
+    <circle cx="143" cy="139" r="4.5" fill="#0F172A"/>
+    <circle cx="115" cy="137" r="1.5" fill="#FFFFFF"/>
+    <circle cx="145" cy="137" r="1.5" fill="#FFFFFF"/>
+    <!-- Surprised / nervous mouth -->
+    <ellipse cx="128" cy="158" rx="7" ry="5" fill="#3E1E08"/>
+  </g>
+
+  <!-- Bold Red Prohibition Sign (No Symbol) -->
+  <g filter="url(#shadow)">
+    <circle cx="128" cy="128" r="88" fill="none" stroke="url(#banGrad)" stroke-width="18"/>
+    <line x1="66" y1="66" x2="190" y2="190" stroke="url(#banGrad)" stroke-width="18" stroke-linecap="round"/>
+  </g>
+</svg>
