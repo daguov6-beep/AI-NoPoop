@@ -1,4 +1,5 @@
-# Local backups & generated personal reports (NEVER commit!)
+# Local backups, build artifacts & generated personal reports (NEVER commit!)
+dist/
 local_backups/
 backups/
 *.reg

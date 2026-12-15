@@ -21,7 +21,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Platform-Windows%20%7C%20macOS-0078D6?style=flat-square" alt="Platform" />
   <img src="https://img.shields.io/badge/Dependency-Zero%20(Plain%20Text)-22C55E?style=flat-square" alt="Zero Dependency" />
-  <img src="https://img.shields.io/badge/Version-v1.2.0-38BDF8?style=flat-square" alt="Version" />
+  <img src="https://img.shields.io/badge/Version-v1.3.0-38BDF8?style=flat-square" alt="Version" />
   <img src="https://img.shields.io/badge/License-GPLv3-F59E0B?style=flat-square" alt="GPLv3 License" />
 </p>
 
@@ -60,11 +60,17 @@
 
 ---
 
-## 快速上手
+## 快速上手（小白绿色软件 + 极客命令行双形态）
 
-### Windows（Win10 / Win11 开箱即用，提供「小白图形版 + 极客命令行版」）
-1. **小白推荐（原生桌面图形界面，零门槛）**：下载仓库 ZIP 并解压，直接双击 **`点我打开_AI禁止拉屎(图形界面).bat`** —— 打开自动体检，顶部直接用大白话告诉你下一步点哪，双击任意软件即可直接打开隐藏文件夹！
-2. **极客命令行版**：双击 **`启动_AI禁止拉屎.bat`**，或在 PowerShell 中运行：
+### 🟢 方式一：小白直接下载绿色单文件软件（最推荐！）
+- **Windows（仅 135 KB，免安装、自带 🚫💩 图标）**：直接点击下载 👉 **[AI-NoPoop-Windows.exe](https://github.com/daguov6-beep/AI-NoPoop/releases/latest/download/AI-NoPoop-Windows.exe)**
+  - 下载完就这**一个软件文件**，双击直接打开傻瓜式暗色图形界面（自动体检、大白话 3 步引导、双击打开隐藏文件夹、一键检查更新、右上角直达 GitHub 主页）；
+  - *注：因未购买商业签名证书，首次双击若 Windows SmartScreen 提示「未知发布者」，点「更多信息 → 仍要运行」即可；软件由微软原生 `csc.exe` 零加壳编译，也可运行 `build/build_release.ps1` 自行从源码编译。*
+- **macOS（Intel / Apple Silicon）**：下载 👉 **[AI-NoPoop-macOS.zip](https://github.com/daguov6-beep/AI-NoPoop/releases/latest/download/AI-NoPoop-macOS.zip)**，解压后右键 `AI-NoPoop.app` → 打开。
+- **官方主页**：https://daguov6-beep.github.io/AI-NoPoop/
+
+### 💻 方式二：极客纯明文脚本版（零编译、右键记事本逐行审计）
+- **Windows**：双击 `点我打开_AI禁止拉屎(图形界面).bat` 或 `启动_AI禁止拉屎.bat`，或在 PowerShell 中运行：
 ```powershell
 .\ai_nopoop.ps1 -Mode Audit                # 🗺️ 扫描藏屎地图
 .\ai_nopoop.ps1 -Mode Clean -DryRun        # 🧻 演习预览一键擦屁股
@@ -72,9 +78,7 @@
 .\ai_nopoop.ps1 -Mode Report               # 📊 导出可视化 HTML 战报
 ```
 
-### macOS（Intel / Apple Silicon）
-1. 下载解压后双击 **`启动_AI禁止拉屎.command`**；
-2. 或在终端运行：
+- **macOS**：
 ```bash
 chmod +x ./ai_nopoop_mac.sh
 ./ai_nopoop_mac.sh audit                   # 🗺️ 扫描藏屎地图

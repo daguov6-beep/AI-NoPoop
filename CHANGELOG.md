@@ -1,5 +1,17 @@
 # 更新日志 (Changelog)
 
+## v1.3.0 (2026-12-15)
+
+### 新增
+- **📦 真正单文件绿色软件 `AI-NoPoop-Windows.exe`（仅 135 KB，自带 🚫💩 软件图标）**：
+  - 使用微软原生 C# WPF（`src/win/AI-NoPoop.cs` + `build/build_release.ps1`）零加壳编译，无需解压一堆脚本、无需装任何运行库，拷贝到任意目录双击直接打开傻瓜式暗色图形软件；
+  - 完整内嵌全部核心功能：打开自动扫描 + 顶部大白话 3 步引导 + 绿档安全清垃圾 + 可视化选目录搬出 C 盘 + 实时物理 SSD 监控摄像头 + 省心超阈值自动擦屁股（内置 `--autowipe` 无头模式）+ 一键导出网页战报 + 双击直达隐藏文件夹；
+  - **新增右上角「检查更新」与「GitHub 主页」按钮**：平时 100% 离线不偷跑，手动点击「检查更新」即安全查询 GitHub 最新 Release 并提示下载。
+- **🍎 同步打包 `AI-NoPoop-macOS.zip`**（内含标准 `AI-NoPoop.app` 绿色应用包）。
+- **🌐 官网与 README 升级直链下载**：官网（https://daguov6-beep.github.io/AI-NoPoop/）大按钮直接下载 `AI-NoPoop-Windows.exe` 与 `AI-NoPoop-macOS.zip`，同时完整保留纯明文命令行源码版给极客用户。
+
+---
+
 ## v1.2.0 (2026-12-15)
 
 ### 新增

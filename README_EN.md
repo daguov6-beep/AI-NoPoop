@@ -21,7 +21,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Platform-Windows%20%7C%20macOS-0078D6?style=flat-square" alt="Platform" />
   <img src="https://img.shields.io/badge/Dependency-Zero%20(Plain%20Text)-22C55E?style=flat-square" alt="Zero Dependency" />
-  <img src="https://img.shields.io/badge/Version-v1.2.0-38BDF8?style=flat-square" alt="Version" />
+  <img src="https://img.shields.io/badge/Version-v1.3.0-38BDF8?style=flat-square" alt="Version" />
   <img src="https://img.shields.io/badge/License-GPLv3-F59E0B?style=flat-square" alt="GPLv3 License" />
 </p>
 
@@ -60,26 +60,29 @@ Install a handful of AI apps (Cursor, Antigravity, ChatGPT/Codex, Claude, Ollama
 
 ---
 
-## Quick Start
+## Quick Start (Standalone Portable App + Plain-Text CLI)
 
-### Windows (Beginner Desktop GUI + Geek CLI)
-- **Desktop GUI (Recommended for Everyone)**: Download ZIP, extract, and double-click **`点我打开_AI禁止拉屎(图形界面).bat`** — launches a native dark WPF desktop window with auto-scan, guided 3-step plain-language buttons, double-click folder jump, and live SSD camera!
-- **CLI Edition**: Double-click **`启动_AI禁止拉屎.bat`**, or run:
+### 🟢 Standalone Portable App (Recommended — Zero Setup!)
+- **Windows (`135 KB` single `.exe`, native WPF dark GUI, custom 🚫💩 icon, built-in Check Update)**:
+  👉 Download **[AI-NoPoop-Windows.exe](https://github.com/daguov6-beep/AI-NoPoop/releases/latest/download/AI-NoPoop-Windows.exe)** and double-click!
+  *(Compiled natively with Microsoft `csc.exe` from open-source `src/win/AI-NoPoop.cs`. If Windows SmartScreen warns about an unsigned indie app on first launch, click "More info → Run anyway", or build it yourself via `build/build_release.ps1`.)*
+- **macOS (Intel & Apple Silicon)**:
+  👉 Download **[AI-NoPoop-macOS.zip](https://github.com/daguov6-beep/AI-NoPoop/releases/latest/download/AI-NoPoop-macOS.zip)**, extract, and right-click `AI-NoPoop.app` → Open.
+- **Official Website**: https://daguov6-beep.github.io/AI-NoPoop/
+
+### 💻 Plain-Text CLI Edition (Zero Binaries)
 ```powershell
+# Windows PowerShell
 .\ai_nopoop.ps1 -Mode Audit
 .\ai_nopoop.ps1 -Mode Clean -DryRun
 .\ai_nopoop.ps1 -Mode Watch
-.\ai_nopoop.ps1 -Mode Report
 ```
-
-### macOS (Intel & Apple Silicon)
-Download ZIP, extract, and double-click **`启动_AI禁止拉屎.command`**, or run:
 ```bash
+# macOS Terminal
 chmod +x ./ai_nopoop_mac.sh
 ./ai_nopoop_mac.sh audit
 ./ai_nopoop_mac.sh clean --dry-run
 ./ai_nopoop_mac.sh watch
-./ai_nopoop_mac.sh report
 ```
 
 ---
