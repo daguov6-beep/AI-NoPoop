@@ -53,3 +53,9 @@ Mit ein paar KI-Tools (Cursor, Antigravity, ChatGPT, Claude, Ollama, LM Studio, 
 - **macOS**: ZIP entpacken und `启动_AI禁止拉屎.command` doppelklicken (oder `chmod +x ./ai_nopoop_mac.sh && ./ai_nopoop_mac.sh audit`).
 
 > 💡 **SSD-Tipp**: Caches nicht täglich leeren — Apps laden sie beim nächsten Start neu herunter und erhöhen so die SSD-Abnutzung. Alle 1–2 Monate oder schwellenwertbasiert ist optimal.
+
+---
+
+## Lizenz (GNU GPLv3)
+
+Veröffentlicht unter der **[GNU General Public License v3.0 (GPLv3)](../../LICENSE)**. Jede Änderung oder Weiterverbreitung **muss den Originalautor (`daguov6-beep`) nennen, Änderungen dokumentieren und den gesamten geänderten Quellcode ebenfalls unter GPLv3 veröffentlichen** (kein Closed-Source-Repackaging).

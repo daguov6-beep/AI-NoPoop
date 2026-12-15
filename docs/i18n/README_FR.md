@@ -53,3 +53,9 @@ Dès que vous installez plusieurs outils IA (Cursor, Antigravity, ChatGPT, Claud
 - **macOS** : extrayez le ZIP et double-cliquez sur `启动_AI禁止拉屎.command` (ou `chmod +x ./ai_nopoop_mac.sh && ./ai_nopoop_mac.sh audit`).
 
 > 💡 **Conseil SSD** : évitez de vider les caches chaque jour (les apps les retéléchargent aussitôt, ce qui augmente l'usure du SSD). Tous les 1 à 2 mois ou par seuil automatique est optimal.
+
+---
+
+## Licence (GNU GPLv3)
+
+Distribué sous **[GNU General Public License v3.0 (GPLv3)](../../LICENSE)**. Toute modification ou redistribution **doit conserver l'attribution de l'auteur original (`daguov6-beep`), documenter les changements et publier l'intégralité du code source modifié sous GPLv3** (repackaging propriétaire interdit).

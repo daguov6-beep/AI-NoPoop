@@ -21,8 +21,8 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Platform-Windows%20%7C%20macOS-0078D6?style=flat-square" alt="Platform" />
   <img src="https://img.shields.io/badge/Dependency-Zero%20(Plain%20Text)-22C55E?style=flat-square" alt="Zero Dependency" />
-  <img src="https://img.shields.io/badge/Version-v1.1.0-38BDF8?style=flat-square" alt="Version" />
-  <img src="https://img.shields.io/badge/License-MIT-F59E0B?style=flat-square" alt="MIT License" />
+  <img src="https://img.shields.io/badge/Version-v1.1.1-38BDF8?style=flat-square" alt="Version" />
+  <img src="https://img.shields.io/badge/License-GPLv3-F59E0B?style=flat-square" alt="GPLv3 License" />
 </p>
 
 <p align="center">
@@ -90,4 +90,11 @@ chmod +x ./ai_nopoop_mac.sh
 - **不要天天清缓存！** 清空网页/Electron 缓存后软件下次启动会重新下载写盘，**频繁清理反而加重 SSD 损耗**。建议每 **1~2 个月** 或开启「超 2 GB 自动擦屁股」即可。
 - **纯明文零黑盒**：全仓库无任何编译二进制，右键记事本即可逐行审计；全离线运行，不联网、不收集遥测。
 
-> 详细更新记录请见 [CHANGELOG.md](CHANGELOG.md) · 开源协议 [MIT License](LICENSE)
+## 开源协议与版权监管声明
+
+本项目采用 **[GNU General Public License v3.0 (GPLv3)](LICENSE)** 强传染开源协议：
+- ✅ 个人与社区完全免费使用、学习与开源协作；
+- 🔒 **强监管与防闭源保护**：任何二次改编、打包或再分发，**必须保留原作者署名（`daguov6-beep`）、明确标注全部修改内容，并以相同的 GPLv3 协议完整公开修改后的源代码**；严禁闭源魔改或去掉原作者署名后私自套壳分发。
+- 📩 如需商业合作或例外授权，请通过本仓库 GitHub Issue 联系原作者。
+
+> 详细更新记录请见 [CHANGELOG.md](CHANGELOG.md)

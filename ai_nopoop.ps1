@@ -20,7 +20,7 @@ param(
 [Console]::OutputEncoding = [System.Text.Encoding]::UTF8
 $OutputEncoding = [System.Text.Encoding]::UTF8
 
-$AppVersion = "1.1.0"
+$AppVersion = "1.1.1"
 $ScriptPath = $PSCommandPath
 if (-not $ScriptPath) { $ScriptPath = $MyInvocation.MyCommand.Path }
 $ScriptDir  = Split-Path -Parent $ScriptPath

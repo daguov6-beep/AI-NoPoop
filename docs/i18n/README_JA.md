@@ -59,3 +59,9 @@ Cursor、Antigravity、ChatGPT、Claude、Ollama、LM Studio、Playwright など
 - **macOS**：ZIPを展開し `启动_AI禁止拉屎.command` をダブルクリック（または `chmod +x ./ai_nopoop_mac.sh && ./ai_nopoop_mac.sh audit`）
 
 > ⚠️ **SSD保護のヒント**：キャッシュを毎日削除すると次回起動時に再ダウンロードが発生し、かえってSSD書き込みが増えます。1〜2ヶ月に1回、または閾値ベースの自動クリーンがおすすめです。
+
+---
+
+## ライセンス（GNU GPLv3）
+
+本プロジェクトは **[GNU General Public License v3.0 (GPLv3)](../../LICENSE)** の下で公開されています。改変・再配布を行う場合は、**原作者（`daguov6-beep`）のクレジット表記、変更点の明示、および同一の GPLv3 でのソースコード公開**が必須です（クローズドソース化は禁止）。

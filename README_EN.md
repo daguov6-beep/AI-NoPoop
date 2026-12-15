@@ -21,8 +21,8 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Platform-Windows%20%7C%20macOS-0078D6?style=flat-square" alt="Platform" />
   <img src="https://img.shields.io/badge/Dependency-Zero%20(Plain%20Text)-22C55E?style=flat-square" alt="Zero Dependency" />
-  <img src="https://img.shields.io/badge/Version-v1.1.0-38BDF8?style=flat-square" alt="Version" />
-  <img src="https://img.shields.io/badge/License-MIT-F59E0B?style=flat-square" alt="MIT License" />
+  <img src="https://img.shields.io/badge/Version-v1.1.1-38BDF8?style=flat-square" alt="Version" />
+  <img src="https://img.shields.io/badge/License-GPLv3-F59E0B?style=flat-square" alt="GPLv3 License" />
 </p>
 
 <p align="center">
@@ -88,4 +88,11 @@ chmod +x ./ai_nopoop_mac.sh
 - **Don't wipe caches daily!** Clearing browser/Electron caches forces apps to re-download and rewrite hundreds of MBs on next launch, *increasing* SSD wear. Once every 1–2 months (or threshold-based Auto-Wipe) is ideal.
 - **Zero black boxes**: 100% readable scripts, zero binaries, zero telemetry, zero network requests.
 
-See [CHANGELOG.md](CHANGELOG.md) · [MIT License](LICENSE)
+## License & Copyleft Notice
+
+Licensed under **[GNU General Public License v3.0 (GPLv3)](LICENSE)**:
+- Free for personal use and open-source collaboration.
+- **Copyleft & Attribution Required**: Any modified version or redistribution **must retain the original author's attribution (`daguov6-beep`), document all changes made, and release the full modified source code under GPLv3**. Closed-source repackaging or stripping author credit is strictly prohibited.
+- For special licensing inquiries, please open a GitHub Issue to contact the original author.
+
+See [CHANGELOG.md](CHANGELOG.md)

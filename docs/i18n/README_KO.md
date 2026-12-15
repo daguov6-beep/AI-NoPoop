@@ -53,3 +53,9 @@ Cursor, Antigravity, ChatGPT, Claude, Ollama, LM Studio, Playwright 같은 AI �
 - **macOS**: ZIP 압축 해제 후 `启动_AI禁止拉屎.command` 더블 클릭 (또는 `chmod +x ./ai_nopoop_mac.sh && ./ai_nopoop_mac.sh audit`)
 
 > 💡 **SSD 수명 보호 팁**: 캐시를 매일 지우면 앱 실행 시 수백 MB를 다시 내려받아 오히려 SSD 쓰기량이 늘어납니다. 1~2개월에 한 번 또는 임계값 기반 자동 정리를 권장합니다.
+
+---
+
+## 라이선스 (GNU GPLv3)
+
+본 프로젝트는 **[GNU General Public License v3.0 (GPLv3)](../../LICENSE)** 라이선스를 따릅니다. 수정 및 재배포 시 **원저작자(`daguov6-beep`) 표기, 변경 사항 명시 및 동일한 GPLv3 라이선스로 전체 소스 코드 공개**가 필수입니다(비공개 상업적 재포장 금지).
