@@ -21,7 +21,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Platform-Windows%20%7C%20macOS-0078D6?style=flat-square" alt="Platform" />
   <img src="https://img.shields.io/badge/Dependency-Zero%20(Plain%20Text)-22C55E?style=flat-square" alt="Zero Dependency" />
-  <img src="https://img.shields.io/badge/Version-v1.3.0-38BDF8?style=flat-square" alt="Version" />
+  <img src="https://img.shields.io/badge/Version-v1.4.0-38BDF8?style=flat-square" alt="Version" />
   <img src="https://img.shields.io/badge/License-GPLv3-F59E0B?style=flat-square" alt="GPLv3 License" />
 </p>
 
@@ -63,7 +63,7 @@ Install a handful of AI apps (Cursor, Antigravity, ChatGPT/Codex, Claude, Ollama
 ## Quick Start (Standalone Portable App + Plain-Text CLI)
 
 ### 🟢 Standalone Portable App (Recommended — Zero Setup!)
-- **Windows (`135 KB` single `.exe`, native WPF dark GUI, custom 🚫💩 icon, built-in Check Update)**:
+- **Windows (`168 KB` single `.exe`, native WPF dark GUI, custom 🚫💩 icon, built-in 7-language auto-detect & live switcher, Check Update)**:
   👉 Download **[AI-NoPoop-Windows.exe](https://github.com/daguov6-beep/AI-NoPoop/releases/latest/download/AI-NoPoop-Windows.exe)** and double-click!
   *(Compiled natively with Microsoft `csc.exe` from open-source `src/win/AI-NoPoop.cs`. If Windows SmartScreen warns about an unsigned indie app on first launch, click "More info → Run anyway", or build it yourself via `build/build_release.ps1`.)*
 - **macOS (Intel & Apple Silicon)**:
