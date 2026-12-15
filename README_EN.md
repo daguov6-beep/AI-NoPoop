@@ -1,0 +1,91 @@
+<p align="center">
+  <img src="assets/logo.svg" width="140" alt="AI-NoPoop Logo" />
+</p>
+
+<h1 align="center">AI-NoPoop · 🚫💩 Stop AI Apps From Pooping Everywhere</h1>
+
+<p align="center">
+  <b>A zero-dependency Windows &amp; macOS utility to map 30+ messy AI apps, catch sneaky SSD writers live, safely wipe caches, and redirect models/caches to one clean hub.</b>
+</p>
+
+<p align="center">
+  <a href="README.md">简体中文</a> ·
+  <b>English</b> ·
+  <a href="docs/i18n/README_JA.md">日本語</a> ·
+  <a href="docs/i18n/README_KO.md">한국어</a> ·
+  <a href="docs/i18n/README_ES.md">Español</a> ·
+  <a href="docs/i18n/README_FR.md">Français</a> ·
+  <a href="docs/i18n/README_DE.md">Deutsch</a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Platform-Windows%20%7C%20macOS-0078D6?style=flat-square" alt="Platform" />
+  <img src="https://img.shields.io/badge/Dependency-Zero%20(Plain%20Text)-22C55E?style=flat-square" alt="Zero Dependency" />
+  <img src="https://img.shields.io/badge/Version-v1.1.0-38BDF8?style=flat-square" alt="Version" />
+  <img src="https://img.shields.io/badge/License-MIT-F59E0B?style=flat-square" alt="MIT License" />
+</p>
+
+<p align="center">
+  <img src="assets/preview.svg" width="840" alt="AI-NoPoop Visual Preview" />
+</p>
+
+---
+
+## Why AI-NoPoop?
+
+Install a handful of AI apps (Cursor, Antigravity, ChatGPT/Codex, Claude, Ollama, LM Studio, Playwright...) and your system drive quietly loses tens of gigabytes:
+
+- **Hidden folders everywhere**: Scattered across `~/.xxx`, `AppData\Local/Roaming`, and `~/Library/Application Support` without telling you.
+- **Silent background SSD writes**: Some desktop AI wrappers keep writing caches, logs, and indexes even after you close the window.
+- **Messy uninstalls**: Built-in uninstallers leave hundreds of megabytes of dead caches behind.
+
+**AI-NoPoop** is 100% plain-text, auditable, offline PowerShell + Bash/Zsh—no sketchy system hacks or fragile `AppData` symlinks.
+
+---
+
+## Core Features
+
+1. **🗺️ Storage Radar & 48h Sneaky-Writer Detector**
+   - Maps hidden directories for **30+ popular AI tools** across Windows & macOS and flags apps actively writing to disk in the last 48 hours.
+2. **🧻 One-Click Safe Wipe (Strict Green-Tier Allowlist)**
+   - Built-in path safety guard cleans **only** pure caches/logs (`Cache`, `Code Cache`, `logs`, `traces`, `Temp`)—**never** touches logins, cookies, chat DBs, models, or code. Supports dry-run previews and explicit confirmation.
+3. **💩➡️📦 Go Poop Elsewhere (Official Env Var Hub)**
+   - Uses official native environment variables (`OLLAMA_MODELS`, `HF_HOME`, `PIP_CACHE_DIR`, `UV_CACHE_DIR`, `NPM_CONFIG_CACHE`, `PLAYWRIGHT_BROWSERS_PATH`) with automatic backup to redirect heavy models & caches to a secondary drive (`D:\AI_Hub`) or external macOS SSD (`/Volumes/...`).
+4. **📹 Live Surveillance Camera**
+   - Read-only real-time watcher that reports physical SSD write speed and catches which AI folder is actively writing new files every 5 seconds. Press `Ctrl+C` anytime.
+5. **🤖 Smart Auto-Wipe (Zero Background RAM, Off by Default)**
+   - Uses native Windows Task Scheduler / macOS `launchd` to check every N days (default: 30) and wipe **only** if green-tier caches exceed your threshold (default: 2 GB)—protecting SSD endurance.
+6. **📊 Visual HTML Report**
+   - Generates a standalone offline HTML dashboard with Light/Dark theme toggle, search/filter pills, and a one-click privacy-redacted summary button for easy sharing.
+
+---
+
+## Quick Start
+
+### Windows (PowerShell 5.1 & 7+)
+Download ZIP, extract, and double-click **`启动_AI禁止拉屎.bat`**, or run:
+```powershell
+.\ai_nopoop.ps1 -Mode Audit
+.\ai_nopoop.ps1 -Mode Clean -DryRun
+.\ai_nopoop.ps1 -Mode Watch
+.\ai_nopoop.ps1 -Mode Report
+```
+
+### macOS (Intel & Apple Silicon)
+Download ZIP, extract, and double-click **`启动_AI禁止拉屎.command`**, or run:
+```bash
+chmod +x ./ai_nopoop_mac.sh
+./ai_nopoop_mac.sh audit
+./ai_nopoop_mac.sh clean --dry-run
+./ai_nopoop_mac.sh watch
+./ai_nopoop_mac.sh report
+```
+
+---
+
+## SSD Health Tip & Trust Guarantee
+
+- **Don't wipe caches daily!** Clearing browser/Electron caches forces apps to re-download and rewrite hundreds of MBs on next launch, *increasing* SSD wear. Once every 1–2 months (or threshold-based Auto-Wipe) is ideal.
+- **Zero black boxes**: 100% readable scripts, zero binaries, zero telemetry, zero network requests.
+
+See [CHANGELOG.md](CHANGELOG.md) · [MIT License](LICENSE)

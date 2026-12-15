@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 440" width="920" height="440">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="100%" stop-color="#111A2E"/>
+    </linearGradient>
+    <linearGradient id="barHot" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FB923C"/>
+      <stop offset="100%" stop-color="#F43F5E"/>
+    </linearGradient>
+    <linearGradient id="barCool" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#6366F1"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="920" height="440" rx="20" fill="url(#bg)" stroke="#263554" stroke-width="2"/>
+
+  <!-- Top window bar -->
+  <circle cx="30" cy="26" r="6" fill="#EF4444"/>
+  <circle cx="50" cy="26" r="6" fill="#F59E0B"/>
+  <circle cx="70" cy="26" r="6" fill="#22C55E"/>
+  <text x="95" y="30" fill="#94A3B8" font-family="Segoe UI, system-ui, sans-serif" font-size="13" font-weight="600">AI-NoPoop v1.1.0 · Visual Storage Radar &amp; Live SSD Surveillance (Windows + macOS)</text>
+
+  <!-- Stat cards -->
+  <g font-family="Segoe UI, system-ui, sans-serif">
+    <rect x="26" y="52" width="204" height="74" rx="14" fill="#17223B" stroke="#263554"/>
+    <text x="44" y="76" fill="#94A3B8" font-size="11" font-weight="600">AI APPS DETECTED</text>
+    <text x="44" y="110" fill="#38BDF8" font-size="26" font-weight="800">12 Apps</text>
+
+    <rect x="246" y="52" width="204" height="74" rx="14" fill="#17223B" stroke="#263554"/>
+    <text x="264" y="76" fill="#94A3B8" font-size="11" font-weight="600">TOTAL FOOTPRINT</text>
+    <text x="264" y="110" fill="#F8FAFC" font-size="26" font-weight="800">42.6 GB</text>
+
+    <rect x="466" y="52" width="204" height="74" rx="14" fill="#17223B" stroke="#263554"/>
+    <text x="484" y="76" fill="#94A3B8" font-size="11" font-weight="600">48H ACTIVE WRITERS</text>
+    <text x="484" y="110" fill="#F43F5E" font-size="26" font-weight="800">3 Sneaky</text>
+
+    <rect x="686" y="52" width="208" height="74" rx="14" fill="#17223B" stroke="#263554"/>
+    <text x="704" y="76" fill="#94A3B8" font-size="11" font-weight="600">SAFE GREEN WIPE</text>
+    <text x="704" y="110" fill="#22C55E" font-size="26" font-weight="800">4.2 GB</text>
+  </g>
+
+  <!-- App bars -->
+  <g font-family="Segoe UI, system-ui, sans-serif">
+    <rect x="26" y="144" width="868" height="62" rx="12" fill="#17223B" stroke="#263554"/>
+    <text x="44" y="168" fill="#F8FAFC" font-size="14" font-weight="700">AI Coding Agent / IDE Caches</text>
+    <rect x="255" y="154" width="136" height="20" rx="10" fill="#F43F5E" fill-opacity="0.18" stroke="#F43F5E" stroke-opacity="0.45"/>
+    <text x="266" y="168" fill="#FDA4AF" font-size="11" font-weight="700">48h Active Writer</text>
+    <text x="775" y="168" fill="#F8FAFC" font-size="14" font-weight="700">18.4 GB</text>
+    <rect x="44" y="184" width="830" height="8" rx="4" fill="#090F1D"/>
+    <rect x="44" y="184" width="705" height="8" rx="4" fill="url(#barHot)"/>
+
+    <rect x="26" y="216" width="868" height="62" rx="12" fill="#17223B" stroke="#263554"/>
+    <text x="44" y="240" fill="#F8FAFC" font-size="14" font-weight="700">Ollama / LM Studio Local Models</text>
+    <rect x="280" y="226" width="110" height="20" rx="10" fill="#22C55E" fill-opacity="0.15" stroke="#22C55E" stroke-opacity="0.4"/>
+    <text x="294" y="240" fill="#86EFAC" font-size="11" font-weight="700">Static / Safe</text>
+    <text x="775" y="240" fill="#F8FAFC" font-size="14" font-weight="700">12.8 GB</text>
+    <rect x="44" y="256" width="830" height="8" rx="4" fill="#090F1D"/>
+    <rect x="44" y="256" width="490" height="8" rx="4" fill="url(#barCool)"/>
+
+    <rect x="26" y="288" width="868" height="62" rx="12" fill="#17223B" stroke="#263554"/>
+    <text x="44" y="312" fill="#F8FAFC" font-size="14" font-weight="700">Desktop AI Clients + Playwright + npm/uv/pip</text>
+    <rect x="372" y="298" width="136" height="20" rx="10" fill="#F43F5E" fill-opacity="0.18" stroke="#F43F5E" stroke-opacity="0.45"/>
+    <text x="383" y="312" fill="#FDA4AF" font-size="11" font-weight="700">48h Active Writer</text>
+    <text x="775" y="312" fill="#F8FAFC" font-size="14" font-weight="700">11.4 GB</text>
+    <rect x="44" y="328" width="830" height="8" rx="4" fill="#090F1D"/>
+    <rect x="44" y="328" width="430" height="8" rx="4" fill="url(#barHot)"/>
+  </g>
+
+  <!-- Live camera strip -->
+  <rect x="26" y="366" width="868" height="52" rx="12" fill="#090F1D" stroke="#334155"/>
+  <circle cx="48" cy="392" r="6" fill="#F43F5E"/>
+  <text x="64" y="396" fill="#E2E8F0" font-family="Consolas, Menlo, monospace" font-size="12.5">[LIVE CAMERA] SSD Write: 0.42 MB/s | Caught: AI-Client (+14 files / 8.6 MB) -&gt; Ready for Safe Wipe</text>
+</svg>
