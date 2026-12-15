@@ -21,7 +21,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Platform-Windows%20%7C%20macOS-0078D6?style=flat-square" alt="Platform" />
   <img src="https://img.shields.io/badge/Dependency-Zero%20(Plain%20Text)-22C55E?style=flat-square" alt="Zero Dependency" />
-  <img src="https://img.shields.io/badge/Version-v1.1.1-38BDF8?style=flat-square" alt="Version" />
+  <img src="https://img.shields.io/badge/Version-v1.2.0-38BDF8?style=flat-square" alt="Version" />
   <img src="https://img.shields.io/badge/License-GPLv3-F59E0B?style=flat-square" alt="GPLv3 License" />
 </p>
 
@@ -62,9 +62,9 @@
 
 ## 快速上手
 
-### Windows（Win10 / Win11 开箱即用）
-1. 下载仓库 ZIP 并解压，直接双击 **`启动_AI禁止拉屎.bat`**；
-2. 或在 PowerShell 中直接运行：
+### Windows（Win10 / Win11 开箱即用，提供「小白图形版 + 极客命令行版」）
+1. **小白推荐（原生桌面图形界面，零门槛）**：下载仓库 ZIP 并解压，直接双击 **`点我打开_AI禁止拉屎(图形界面).bat`** —— 打开自动体检，顶部直接用大白话告诉你下一步点哪，双击任意软件即可直接打开隐藏文件夹！
+2. **极客命令行版**：双击 **`启动_AI禁止拉屎.bat`**，或在 PowerShell 中运行：
 ```powershell
 .\ai_nopoop.ps1 -Mode Audit                # 🗺️ 扫描藏屎地图
 .\ai_nopoop.ps1 -Mode Clean -DryRun        # 🧻 演习预览一键擦屁股

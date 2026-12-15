@@ -14,7 +14,7 @@
 
 set -u
 
-APP_VERSION="1.1.1"
+APP_VERSION="1.2.0"
 SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
 SCRIPT_PATH="$SCRIPT_DIR/$(basename "$0")"
 USER_HOME="$HOME"

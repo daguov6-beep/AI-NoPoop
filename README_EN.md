@@ -21,7 +21,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Platform-Windows%20%7C%20macOS-0078D6?style=flat-square" alt="Platform" />
   <img src="https://img.shields.io/badge/Dependency-Zero%20(Plain%20Text)-22C55E?style=flat-square" alt="Zero Dependency" />
-  <img src="https://img.shields.io/badge/Version-v1.1.1-38BDF8?style=flat-square" alt="Version" />
+  <img src="https://img.shields.io/badge/Version-v1.2.0-38BDF8?style=flat-square" alt="Version" />
   <img src="https://img.shields.io/badge/License-GPLv3-F59E0B?style=flat-square" alt="GPLv3 License" />
 </p>
 
@@ -62,8 +62,9 @@ Install a handful of AI apps (Cursor, Antigravity, ChatGPT/Codex, Claude, Ollama
 
 ## Quick Start
 
-### Windows (PowerShell 5.1 & 7+)
-Download ZIP, extract, and double-click **`启动_AI禁止拉屎.bat`**, or run:
+### Windows (Beginner Desktop GUI + Geek CLI)
+- **Desktop GUI (Recommended for Everyone)**: Download ZIP, extract, and double-click **`点我打开_AI禁止拉屎(图形界面).bat`** — launches a native dark WPF desktop window with auto-scan, guided 3-step plain-language buttons, double-click folder jump, and live SSD camera!
+- **CLI Edition**: Double-click **`启动_AI禁止拉屎.bat`**, or run:
 ```powershell
 .\ai_nopoop.ps1 -Mode Audit
 .\ai_nopoop.ps1 -Mode Clean -DryRun
